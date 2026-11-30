@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "NEXUS — Carpathian Outpost",
+  "short_name": "NEXUS",
+  "description": "Low-poly tactical survival game",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0f1216",
+  "theme_color": "#0f1216",
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
